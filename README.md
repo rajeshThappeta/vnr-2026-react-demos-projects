@@ -1,0 +1,11 @@
+- Creating a React component
+- Display the state to UI
+- Event handling
+
+- Chaging state of a component
+- Conditional rendering
+- Parent-child Interaction
+- Side effects
+- Routing
+- Form validation & submissions
+- State management
