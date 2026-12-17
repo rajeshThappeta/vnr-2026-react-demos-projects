@@ -25,8 +25,8 @@ function StateChangeDemo() {
     setMarks([...marks, 40]);
   };
 
-  const deleteMarkByIndex=(index)=>{}
-  const updateMarkByIndex=(index)=>{}
+  // const deleteMarkByIndex=(index)=>{}
+  // const updateMarkByIndex=(index)=>{}
 
   return (
     <div>
