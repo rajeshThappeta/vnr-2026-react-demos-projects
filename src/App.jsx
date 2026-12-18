@@ -1,15 +1,15 @@
 // Create component
 // connect CSS file to a component
 import "./App.css";
-import Products from "./components/Products";
+import ApiCall from "./components/ApiCall";
 
 function App() {
   // state(optional)
   // return a react element
   return (
     <div className="text-center">
-      {/* Add Test1 as child */}
-      <Products />
+     
+      <ApiCall />
     </div>
   );
 }
