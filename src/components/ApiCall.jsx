@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 function ApiCall() {
   const [posts, setPosts] = useState([]);
   const [error, setError] = useState(null);
+  
 
   const getData = async () => {
     try {

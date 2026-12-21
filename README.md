@@ -5,12 +5,15 @@
 - Parent-child Interaction
 - Reusuability of a component
 - Conditional rendering
-
-
 - Side effects
+
 - Form validation & submissions
 - Routing
 - State management
+
+
+
+
 
 
 
