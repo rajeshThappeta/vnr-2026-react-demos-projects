@@ -1,12 +1,33 @@
-import "./App.css";
-import FormDemo from "./components/FormDemo";
+import {createBrowserRouter, RouterProvider} from 'react-router'
+import RootLayout from './components/RootLayout'
+import Home from './components/Home'
+import Signup from './components/Signup'
+import Signin from './components/Signin'
+import ContactUs from './components/ContactUs'
+
+
+
+//routing config
+const browserRouterObj = createBrowserRouter([
+  {
+    path:"/",
+    element:<RootLayout />,
+    children:[
+      { path :"/",element:<Home />},
+      { path :"/signup",element:<Signup />},
+      { path :"/signin", element:<Signin />},
+      { path:"/contact", element :<ContactUs />}
+    ]
+  }
+])
 
 function App() {
-  // state(optional)
-  // return a react element
-  return <div className="text-center">
-    <FormDemo />
-  </div>;
+  return (
+    <RouterProvider router={browserRouterObj} />
+  )
 }
 
-export default App;
+export default App
+
+
+// { path :"/",element :<Home />, children:[]}
