@@ -7,10 +7,22 @@
 - Conditional rendering
 - Side effects
 - Form validation & submissions
-
-
 - Routing
+
+
 - State management
+    - Redux
+    - Zustand
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -73,3 +85,12 @@ Conditional rendering
 
 
      useEffect(effect function,[])
+
+
+
+
+
+
+
+     ()=>{ return {a:10}}
+     ()=>({a:10})
